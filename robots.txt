@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jasperwchen.github.io/Domapus/sitemap.xml
